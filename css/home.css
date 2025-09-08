@@ -1,0 +1,19 @@
+#first {
+    background-color: #24353F;
+}
+
+.inner {
+    background-color: #24353F;
+}
+
+
+h1 {
+    color: #17A2B8;
+}
+
+
+.btn {
+    color: white;
+    transition-duration: 0.1s;
+}
+

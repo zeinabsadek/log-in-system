@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- bootstrap -->
+
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <!-- fontawesome -->
+    <link rel="stylesheet" href="css/all.min.css" />
+    <!-- main style -->
+    <link rel="stylesheet" href="css/sign_in.css" />
+    <!-- media style -->
+    <link rel="stylesheet" href="css/media.css" />
+
+
+
+
+</head>
+
+<body>
+
+    <section id="first" class="vh-100 d-flex justify-content-center align-items-center">
+        <div class="container">
+            <section class="inner shadow-lg p-5 w-75 mx-auto text-center">
+                <h1 class="py-2">Smart Login System</h1>
+
+
+
+
+
+
+                <div class=" mb-3">
+                    <input type="email" class="form-control" id="EmailInput" placeholder="Enter your email">
+
+                </div>
+
+                <div class=" mb-3">
+                    <input type="password" class="form-control" id="passwordInput" placeholder="Enter password">
+                </div>
+
+                <p id="failMsg" class="text-danger d-none mx-auto fw-semibold">Inputs required</p>
+                <p id="errorMsg" class="text-danger d-none fw-semibold">Wrong Email or password</p>
+                <p id="successMsg" class="text-success d-none w-25 mx-auto pw fw-semibold">log in sucessful</p>
+                <button onclick="info()" class="btn border-1 my-5  w-100 ">
+                    Sign in
+                </button>
+
+
+
+                <span>Don't have an account?
+                    <a href="index.html" class="text-info" style="cursor:pointer;">Sign up</a>
+                </span>
+
+            </section>
+        </div>
+    </section>
+
+
+
+
+
+
+
+    <!-- bootstrap js -->
+    <script src="Js/bootstrap.bundle.min.js"></script>
+    <!-- main js -->
+    <script src="js/sign in.js"></script>
+
+
+
+</body>
+
+</html>

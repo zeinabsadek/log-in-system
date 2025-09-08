@@ -1,0 +1,42 @@
+#first {
+    background-color: #24353F;
+}
+
+.inner {
+    background-color: #24353F;
+}
+
+h1 {
+    color: #17A2B8;
+}
+
+.form-control {
+    background-color: #24353F;
+    color: #fff;
+
+}
+
+
+.form-control::placeholder {
+    color: #B6B6B6;
+}
+
+.form-control:focus {
+    background-color: #24353F;
+    color: #fff;
+}
+
+.btn {
+    border-color: #17A2B8;
+    color: #17A2B8;
+    transition-duration: 0.1s;
+}
+
+.btn:hover {
+    background-color: #17A2B8;
+    color: white;
+}
+
+span {
+    color: white;
+}
